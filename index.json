@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Ruiqi's DSH Plugins",
+    "zh": "Ruiqi 的 DSH 插件"
+  },
+  "description": {
+    "en": "Four bundles for DeepSeek Harness: Claude OAuth, lore and memory, multi-workspace, and the session header.",
+    "zh": "四个 DeepSeek Harness 组合包：Claude OAuth、规则与记忆、多工作区、会话头。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-claude-oauth",
+      "title": {
+        "en": "Claude OAuth",
+        "zh": "Claude OAuth 登录"
+      },
+      "description": {
+        "en": "Claude OAuth sign-in and Claude model registration for DeepSeek Harness.",
+        "zh": "Claude OAuth 登录，并把 Claude 模型注册到 DeepSeek Harness。"
+      },
+      "icon": "icons/dsh-claude-oauth.svg",
+      "author": "Ruiqi Lei",
+      "homepage": "https://github.com/rn7s2/dsh-claude-oauth#readme",
+      "repository": {
+        "url": "https://github.com/rn7s2/dsh-claude-oauth"
+      },
+      "versions": [
+        {
+          "version": "0.2.1",
+          "publishTimestamp": 1796833451,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-claude-oauth",
+            "commit": "b7e3c0e2141cb6d01dc2349a476d854bb80e707f"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-lore-memory",
+      "title": {
+        "en": "Lore & Memory",
+        "zh": "规则与记忆"
+      },
+      "description": {
+        "en": "Per-workspace lore and agent memory, searchable in Chinese and English, with a page that manages every scope.",
+        "zh": "按工作区保存规则（lore）与代理记忆（memory），可中英文检索，并带统一管理页。"
+      },
+      "icon": "icons/dsh-lore-memory.svg",
+      "author": "Ruiqi Lei",
+      "homepage": "https://github.com/rn7s2/dsh-lore-memory#readme",
+      "repository": {
+        "url": "https://github.com/rn7s2/dsh-lore-memory"
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1793809514,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-lore-memory",
+            "commit": "1819d3582c7159b19fe57b978497378b9726f9ee"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-multi-workspace",
+      "title": {
+        "en": "Multi-workspace",
+        "zh": "多工作区"
+      },
+      "description": {
+        "en": "Pick several folders (native macOS panel or in-app browser), symlink them into one real workspace, and add or remove folders later.",
+        "zh": "把多个文件夹组合成一个工作区（原生 macOS 面板或应用内浏览器），之后可增删文件夹。"
+      },
+      "icon": "icons/dsh-multi-workspace.svg",
+      "author": "Ruiqi Lei",
+      "homepage": "https://github.com/rn7s2/dsh-multi-workspace#readme",
+      "repository": {
+        "url": "https://github.com/rn7s2/dsh-multi-workspace"
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1795426323,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-multi-workspace",
+            "commit": "c06c685a414a646a8c4050029e04b8a5d063026d"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-session-header",
+      "title": {
+        "en": "Session Header",
+        "zh": "会话头"
+      },
+      "description": {
+        "en": "Send the Harness session UUID upstream as x-claude-code-session-id on every pi-ai inference call.",
+        "zh": "把 Harness 会话 UUID 作为 x-claude-code-session-id 随每次 pi-ai 推理请求发送。"
+      },
+      "icon": "icons/dsh-session-header.svg",
+      "author": "Ruiqi Lei",
+      "homepage": "https://github.com/rn7s2/dsh-session-header#readme",
+      "repository": {
+        "url": "https://github.com/rn7s2/dsh-session-header"
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796887902,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-session-header",
+            "commit": "1b68d03bdb895cee34a28cf3f9ed351939ea3c2e"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
