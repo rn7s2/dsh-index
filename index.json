@@ -58,6 +58,18 @@
       },
       "versions": [
         {
+          "version": "0.5.0",
+          "publishTimestamp": 1796922535,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-lore-memory",
+            "commit": "d9a4e7dc3339b98a2309c9844412fcf26291751f"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        },
+        {
           "version": "0.4.0",
           "publishTimestamp": 1793809514,
           "source": {
