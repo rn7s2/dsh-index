@@ -90,8 +90,8 @@
         "zh": "多工作区"
       },
       "description": {
-        "en": "Pick several folders (native macOS panel or in-app browser), symlink them into one real workspace, and add or remove folders later.",
-        "zh": "把多个文件夹组合成一个工作区（原生 macOS 面板或应用内浏览器），之后可增删文件夹。"
+        "en": "Pick several folders (native macOS or Windows panel, or in-app browser), link them into one real workspace, and add or remove folders later.",
+        "zh": "把多个文件夹组合成一个工作区（原生 macOS / Windows 面板或应用内浏览器），之后可增删文件夹。"
       },
       "icon": "icons/dsh-multi-workspace.svg",
       "author": "Ruiqi Lei",
@@ -100,6 +100,18 @@
         "url": "https://github.com/rn7s2/dsh-multi-workspace"
       },
       "versions": [
+        {
+          "version": "0.5.0",
+          "publishTimestamp": 1797008298,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-multi-workspace",
+            "commit": "05828b7250f566865979ff8f2086a8d764eacb3a"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5 <0.3.0"
+          }
+        },
         {
           "version": "0.4.0",
           "publishTimestamp": 1795426323,
