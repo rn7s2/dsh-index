@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "0.2.2",
+          "publishTimestamp": 1797156696,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-claude-oauth",
+            "commit": "187e332942d2ddb918300e053876ff3f5f483d63"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        },
+        {
           "version": "0.2.1",
           "publishTimestamp": 1796833451,
           "source": {
