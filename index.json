@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1797261259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-claude-oauth",
+            "commit": "33adb7502154b0847647e780ba0ca5017c28421c"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.2.2",
           "publishTimestamp": 1797156784,
           "source": {
@@ -69,6 +81,18 @@
         "url": "https://github.com/rn7s2/dsh-lore-memory"
       },
       "versions": [
+        {
+          "version": "0.6.0",
+          "publishTimestamp": 1797261259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-lore-memory",
+            "commit": "3d5b8e089ac3a4740b6f6a3b6b351748d03d7e9b"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
         {
           "version": "0.5.0",
           "publishTimestamp": 1796922535,
@@ -113,6 +137,18 @@
       },
       "versions": [
         {
+          "version": "0.6.0",
+          "publishTimestamp": 1797261259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-multi-workspace",
+            "commit": "e31189f3be6588ff1f9a6a0c1668edcc7e89b8cd"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.5.0",
           "publishTimestamp": 1797008298,
           "source": {
@@ -155,6 +191,18 @@
         "url": "https://github.com/rn7s2/dsh-session-header"
       },
       "versions": [
+        {
+          "version": "0.2.0",
+          "publishTimestamp": 1797261259,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-session-header",
+            "commit": "6d27996990ea23f9952f2de62666dc0e3e005036"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
         {
           "version": "0.1.1",
           "publishTimestamp": 1796887902,

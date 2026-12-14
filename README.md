@@ -2,6 +2,8 @@
 
 A plugin index for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). It lists the four bundles I maintain, each pinned to a commit.
 
+The current releases require DeepSeek Harness **0.3.0-rc.2+** (below 0.4.0).
+
 | Bundle | What it does |
 |---|---|
 | `dsh-claude-oauth` | Claude OAuth sign-in and Claude model registration |
