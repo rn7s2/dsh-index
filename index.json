@@ -82,6 +82,18 @@
       },
       "versions": [
         {
+          "version": "0.6.1",
+          "publishTimestamp": 1797262000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/rn7s2/dsh-multi-workspace",
+            "commit": "364992f05dfe3721dbba84aaddc56c637239737a"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        },
+        {
           "version": "0.6.0",
           "publishTimestamp": 1797261259,
           "source": {
